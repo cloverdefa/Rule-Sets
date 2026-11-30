@@ -1,6 +1,6 @@
 # NAME: Surge Reject-Drop List
 # AUTHOR: DAST
-# Updated: 2026-08-15
+# Updated: 2026-11-30
 # REPO: https://github.com/cloverdefa/Rule-Sets/Surge/Reject-Drop.list
 # DOMAIN: 0
 # DOMAIN-KEYWORD: 0
@@ -8,13 +8,7 @@
 # IP-CIDR: 0
 # IP-CIDR6: 0
 # PROCESS-NAME: 0
-# URL-REGEX: 5
+# URL-REGEX: 0
 # USER-AGENT: 0
-# TOTAL: 5
+# TOTAL: 0
 
-# Line Voom
-URL-REGEX,^https:\/\/legy\.line-apps\.com\/ext\/videohub\/.*$
-URL-REGEX,^https:\/\/legy\.line-apps\.com\/tl\/discover\/api\/v\d+\/recommendTab\/feeds$
-URL-REGEX,^https:\/\/legy\.line-apps\.com\/tl\/discover\/api\/v\d+\/collage\/searchEntry$
-URL-REGEX,^https:\/\/legy\.line-apps\.com\/tl\/api\/v\d+\/feed$
-URL-REGEX,^https:\/\/legy\.line-apps\.com\/tl\/api\/v\d+\/timeline\/.*$
