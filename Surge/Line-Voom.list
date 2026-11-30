@@ -1,0 +1,20 @@
+# NAME: Surge Line-Voom List
+# AUTHOR: DAST
+# Updated: 2026-08-15
+# REPO: https://github.com/cloverdefa/Rule-Sets/Surge/Line-Vooom.list
+# DOMAIN: 0
+# DOMAIN-KEYWORD: 0
+# DOMAIN-SUFFIX: 0
+# IP-CIDR: 0
+# IP-CIDR6: 0
+# PROCESS-NAME: 0
+# URL-REGEX: 5
+# USER-AGENT: 0
+# TOTAL: 5
+
+# Line Voom
+URL-REGEX,^https:\/\/legy\.line-apps\.com\/ext\/videohub\/.*$
+URL-REGEX,^https:\/\/legy\.line-apps\.com\/tl\/discover\/api\/v\d+\/recommendTab\/feeds$
+URL-REGEX,^https:\/\/legy\.line-apps\.com\/tl\/discover\/api\/v\d+\/collage\/searchEntry$
+URL-REGEX,^https:\/\/legy\.line-apps\.com\/tl\/api\/v\d+\/feed$
+URL-REGEX,^https:\/\/legy\.line-apps\.com\/tl\/api\/v\d+\/timeline\/.*$
