@@ -1,11 +1,12 @@
 ! Title: DAST URL Allowlist (AdGuard Home)
-! Updated: 2026-03-10
+! Updated: 2026-12-11
 
 ! DAST Sites
 @@||dns.dast.tw^
 @@||nts.dast.tw^
-@@||unifi-home.dast.tw^
-@@||unifi-office.dast.tw^
+@@||dast1-uckp.dast.tw^
+@@||dast2-ucg.dast.tw^
+@@||dast2-uckp.dast.tw^
 @@||nas.dast.tw^
 @@||pve.dast.tw^
 @@||uptime.dast.tw^
