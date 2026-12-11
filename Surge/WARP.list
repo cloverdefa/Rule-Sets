@@ -17,8 +17,9 @@ DOMAIN,mtproxy.dast.tw
 DOMAIN,nas.dast.tw
 DOMAIN,nts.dast.tw
 DOMAIN,pve.dast.tw
-DOMAIN,unifi-home.dast.tw
-DOMAIN,unifi-office.dast.tw
+DOMAIN,dast1-uckp.dast.tw
+DOMAIN,dast2-ucg.dast.tw
+DOMAIN,dast2-uckp.dast.tw
 DOMAIN,uptime.dast.tw
 DOMAIN,shadow.dast.tw
 DOMAIN,weifan-nas.dast.tw
