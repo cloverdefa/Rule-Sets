@@ -1,6 +1,6 @@
 # NAME: Surge Cloudflare WARP List
 # AUTHOR: DAST
-# Updated: 2026-10-04
+# Updated: 2026-12-29
 # REPO: https://github.com/cloverdefa/Rule-Sets/Surge/WARP.list
 # DOMAIN: 12
 # DOMAIN-KEYWORD: 0
@@ -12,8 +12,8 @@
 # USER-AGENT: 0
 # TOTAL: 16
 
-DOMAIN,dns.dast.tw
 DOMAIN,mtproxy.dast.tw
+DOMAIN,hermes.dast.tw
 DOMAIN,nas.dast.tw
 DOMAIN,nts.dast.tw
 DOMAIN,pve.dast.tw
