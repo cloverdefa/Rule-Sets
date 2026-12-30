@@ -1,5 +1,5 @@
 ! Title: DAST URL Blocklist (AdGuard Home)
-! Updated: 2026-12-11
+! Updated: 2026-12-30
 
 ! 針對台灣的簡訊詐騙
 ||awetd.club^
@@ -47,6 +47,7 @@
 ||b.bingxzs.com^
 ||wro.wjybh.com^
 ||atm.einvoicemanagement-twb.com^
+||gdttcbbv.9fmbvit2.sbs^
 
 ! momo 購物釣魚
 ||lala22.corpmkow.online^
