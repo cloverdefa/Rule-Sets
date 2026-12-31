@@ -115,6 +115,7 @@ udn.com#%#//scriptlet('set-cookie-reload', 'SeenActivityCloseNotice', 'true')
 
 ! udn 健康
 health.udn.com###overlay_show_box
+
 ! 自由時報
 ltn.com.tw##div[data-desc="內廣"]
 ltn.com.tw##div[class="idle_lightbox_target"]
@@ -144,6 +145,7 @@ www.setn.com###liveFrame_1:upward(1):remove()
 
 www.setn.com##.livevodBox:remove()
 www.setn.com##iframe[id="LiveVod"]:upward(1):remove()
+
 ! 隱私權政策
 www.setn.com##div[class^="privacy-area"]
 www.setn.com##div[class^="rightFloat"]
@@ -569,3 +571,6 @@ techritual.com##div[class="td_block_inner td-mc1-wrap"]
 missav123.com#%#//scriptlet('prevent-window-open', 'twinrdsyte.com')
 lai-media.net#%#//scriptlet('set-session-storage-item', 'seenPopup', 'true')
 worldjournal.com##.idle-views:remove()
+
+! 假冒微軟
+||microsoftonlinesecurity.com^
